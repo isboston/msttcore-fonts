@@ -1,3 +1,4 @@
+[![Downloads](https://img.shields.io/github/downloads/isboston/msttcore-fonts/total)](https://github.com/isboston/msttcore-fonts/releases)
 # msttcore-fonts
 Packaging and installer scripts for Microsoft TrueType Core Fonts  
 (Arial, Verdana, Calibri, Cambria, Candara, Consolas, Constantia, Corbel, etc.) on Linux.
